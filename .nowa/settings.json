@@ -1,0 +1,11 @@
+{
+    "version": "3.2.0",
+    "app": {
+        "name": "a",
+        "package_name": "com.example.a"
+    },
+    "main": {},
+    "experimental": {
+        "load_packages": true
+    }
+}
